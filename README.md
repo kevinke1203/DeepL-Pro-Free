@@ -8,6 +8,12 @@
 
 ## DeepL Pro 适合做什么？
 
+<p align="center">
+  <a href="assets/guide/overview.png?raw=true">
+    <img src="assets/guide/overview.png" width="504" alt="DeepL Pro 五种使用流程总览，涵盖论文翻译、文档翻译、邮件润色、创建术语表和网页翻译">
+  </a>
+</p>
+
 | 你想做的事 | 推荐用法 | 操作示例 |
 | --- | --- | --- |
 | 看英文论文，判断值不值得精读 | 先译摘要，核对研究结论和限定词 | [论文翻译](#论文翻译) |
@@ -39,9 +45,11 @@
 
 ## DeepL Pro 使用教程
 
-以下步骤以网页版为主。打开 [DeepL 翻译器](https://www.deepl.com/zh/translator)，登录已开通相应服务的账号，再按下面的场景操作。
+以下步骤以网页版为主。打开 [DeepL 翻译器](https://www.deepl.com/zh/translator)，登录已开通相应服务的账号。点击下方操作示意图可查看大图，按钮位置可能随版本变化。
 
 ### 论文翻译
+
+[![论文翻译流程：粘贴摘要，选择英语译为简体中文，对照原文检查数字和否定词](assets/guide/paper.png)](assets/guide/paper.png?raw=true)
 
 1. 选择「翻译文本」，把论文摘要整段粘贴进去。如果复制 PDF 时每行都带换行，先把同一句话接起来。
 2. 选择英语译为简体中文。遇到不合适的译法，可以点击译文中的词，查看[备选译文](https://support.deepl.com/hc/zh-cn/articles/4407359201938-选择备选方案)。
@@ -55,6 +63,8 @@
 
 ### 文档翻译
 
+[![文档翻译流程：拖入 PDF、Word 或 PPT 文件，选择语言并开始翻译，下载后检查排版](assets/guide/document.png)](assets/guide/document.png?raw=true)
+
 1. 打开「翻译文件」，查看工具栏里的当月剩余额度。
 2. 拖入 PDF、Word（`.docx`）或 PowerPoint（`.pptx`）文件，选好目标语言。如果已建好术语表，可以在这一步选用。
 3. 点击「开始」，翻译完成后下载文件。先翻到有双栏、表格或脚注的那一页，检查段落顺序和数字有没有错位。
@@ -62,6 +72,8 @@
 **额度怎么算？** 同一份文件分别译成中文和日文，会用掉 2 份文件额度。每周翻译 3 份英文 PDF、每份只译成中文，4 周就需要 12 份额度。详见 [DeepL 文件翻译步骤与计数规则](https://support.deepl.com/hc/zh-cn/articles/360020569480-使用-DeepL-文件翻译功能翻译文件)。
 
 ### 邮件翻译与润色
+
+[![邮件润色流程：将中文译成英文，用 DeepL Write 调整措辞，核对发货和送达时间](assets/guide/email.png)](assets/guide/email.png?raw=true)
 
 先把中文邮件译成英文，再将英文稿粘贴到 [DeepL Write](https://www.deepl.com/zh/write)，挑选语气合适的改写。向供应商询问交期，可以这样写。
 
@@ -73,6 +85,8 @@
 
 ### 创建术语表
 
+[![创建术语表流程：手动新建术语表，添加 workspace 和工作区这一词对，在翻译时选用](assets/guide/glossary.png)](assets/guide/glossary.png?raw=true)
+
 假设你在翻译一套软件手册，希望每一章都把 `workspace` 译成「工作区」。
 
 1. 在左侧打开「术语表」，选择「新术语表」→「手动创建术语表」。
@@ -82,6 +96,8 @@
 如果还要把中文手册译回英文，可以在[创建术语表](https://support.deepl.com/hc/zh-cn/articles/17793927992092-创建术语表)时勾选「为两个语言方向添加术语」。
 
 ### 网页翻译
+
+[![网页翻译流程：登录 DeepL 浏览器扩展，选择语言并翻译页面，复制代码前切回原文](assets/guide/web.png)](assets/guide/web.png?raw=true)
 
 在 Chrome、Edge 或 Firefox 中[安装 DeepL 浏览器扩展](https://support.deepl.com/hc/zh-cn/articles/4407516019218-激活-DeepL-浏览器扩展)，并在扩展里登录 Pro 账号。打开英文网页，在弹窗中选择简体中文，点击「翻译页面」。
 
